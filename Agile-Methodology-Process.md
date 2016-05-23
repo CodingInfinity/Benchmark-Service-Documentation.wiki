@@ -14,3 +14,9 @@ We had a meeting with the client Ms. Pieterse, Dr. Solms, Ms. Omeleze and Ms. Mi
   * An error in the use case diagram for user management was identified
   * Requirements and reasons for choosing the type of database to be used with this project. It was preliminary agreed that a document-oriented database might be more suited as the data doesn't have a high degree of connection and complexity.
   * A message based architecture will be more suited for message exchange between the backend watcher application and backend management system.
+
+* **23 May 2016**
+During the meeting with the client today we discussed the following aspects:
+  * The possible order in which coding will be taking place of the management modules as well as the system as a whole. Initially the development of the watcher application and the user module for the management service will be taking place in parallel. This is done to provide the team with enough time to master the JavaScript framework to be used, namely ReactJS.
+  * The future of the project as an open source project was also discussed. At the next meeting taking place on Monday the 30th of May 2016, discussion regarding the licensing and branding of the project will be discussed.
+  * The client also requested that the architecture but especially the functional documentation be expanded upon with regards to the so called "watcher" application.
