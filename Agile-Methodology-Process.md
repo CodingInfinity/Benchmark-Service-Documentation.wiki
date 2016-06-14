@@ -26,3 +26,10 @@ During the meeting with the client today we discussed the following aspects:
   * The client suggested that we take security within our backend system out of the scope the project, ie we will not be using a docker container to run the tests within.
   * We spoke about meetings within the holidays, plan was arranged that at least 2 members meet each week with the client.
   * Domain name and Name of project and the creation of the open source repository will be postponed until the later stages of the project.
+
+* **14 June 2016**
+During the meeting with the client today we discussed the following aspects:
+  * We discussed the Architectural Requirements document, and that we need to get rid of duplication of text. Add deployment diagrams.
+  * Discussed the functional requirements, 2 Modules (Management System, Watcher System). Message bus between the two. Watcher nodes shall be autonomous and use a pulling and pushing system. No host security.
+  * Watcher nodes are segregated into jobs ie. time, cpu, memory.
+  * Benchmark jobs are seperated into jobs as well.
